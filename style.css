@@ -1,0 +1,102 @@
+* { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+body {
+  font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #fff;
+  min-height: 100vh;
+  padding: 14px;
+  background-color: #0d0c0b;
+  background-image:
+    radial-gradient(ellipse 90% 60% at 15% -10%, rgba(196,116,44,.35), transparent),
+    radial-gradient(ellipse 80% 50% at 95% 5%, rgba(46,110,166,.18), transparent),
+    linear-gradient(180deg, #151210 0%, #0d0c0b 40%);
+  background-attachment: fixed;
+}
+
+.hidden { display: none !important; }
+main section { animation: fade .2s ease; }
+@keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; } }
+
+/* Большая карточка баланса */
+.balance-card {
+  background: linear-gradient(135deg, rgba(255,140,50,.16), rgba(255,255,255,.04));
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 22px;
+  padding: 20px;
+  margin-bottom: 18px;
+  box-shadow: 0 10px 40px rgba(0,0,0,.35);
+}
+.balance-label { color: #a79a8e; font-size: .82em; margin-bottom: 6px; }
+#total { font-size: 2.1em; font-weight: 800; letter-spacing: .5px; }
+#total-sub { color: #a79a8e; margin-top: 4px; font-size: .95em; }
+
+/* Стеклянные карточки */
+.glass, .coin-card {
+  background: rgba(255,255,255,.055);
+  border: 1px solid rgba(255,255,255,.07);
+  border-radius: 18px;
+  backdrop-filter: blur(12px);
+}
+.coin-card { padding: 14px; margin-bottom: 10px; cursor: pointer; transition: background .15s; }
+.coin-card:active { background: rgba(255,255,255,.1); }
+
+.coin-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+.coin-name { font-weight: 700; font-size: 1.02em; }
+.sym { color: #a79a8e; font-size: .8em; }
+.coin-body { display: flex; justify-content: space-between; align-items: flex-end; gap: 10px; }
+.coin-left { font-size: .85em; color: #cfc5bb; }
+.chip { font-size: .8em; font-weight: 600; }
+.chip.up { color: #4dd07e; }
+.chip.down { color: #ff6b6b; }
+.coin-right { text-align: right; font-weight: 700; white-space: nowrap; }
+.coin-right small { display: block; color: #a79a8e; font-weight: 400; font-size: .78em; }
+
+.spark { width: 92px; height: 34px; opacity: .9; }
+
+/* Кнопки */
+.btn-accent, .btn-green, .btn-red {
+  width: 100%; padding: 15px; border: none; border-radius: 14px;
+  color: #fff; font-size: 1em; font-weight: 700; margin-top: 10px; cursor: pointer;
+}
+.btn-accent { background: linear-gradient(135deg, #ff9d3f, #ff6a3d); color: #1a0f06; }
+.btn-green { background: linear-gradient(135deg, #2fe08a, #17b56a); color: #04210f; }
+.btn-red { background: linear-gradient(135deg, #ff5f5f, #d93636); }
+
+/* Детальный экран */
+.detail-head { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+.icon-btn {
+  width: 38px; height: 38px; border-radius: 12px; border: none;
+  background: rgba(255,255,255,.08); color: #fff; font-size: 1.1em; cursor: pointer;
+}
+.pair { font-weight: 700; font-size: 1.05em; }
+
+.detail-price { margin-bottom: 12px; }
+#detail-price { font-size: 1.9em; font-weight: 800; }
+#detail-change { display: inline-block; margin-top: 4px; }
+
+.tf-row { display: flex; gap: 8px; margin-bottom: 10px; }
+.tf {
+  padding: 7px 16px; border-radius: 10px; border: none; cursor: pointer;
+  background: rgba(255,255,255,.07); color: #cfc5bb; font-size: .85em;
+}
+.tf.active { background: rgba(255,157,63,.9); color: #1a0f06; font-weight: 700; }
+
+#candles { height: 240px; margin-bottom: 12px; }
+
+#detail-info { padding: 14px; line-height: 1.8; color: #d7cdc3; font-size: .93em; margin-bottom: 4px; }
+
+.row { display: flex; gap: 10px; }
+.row .btn-green, .row .btn-red { margin-top: 8px; }
+
+#edit-block { margin-top: 10px; }
+
+/* Формы */
+input {
+  width: 100%; padding: 13px 15px; border-radius: 14px; border: none;
+  background: rgba(255,255,255,.07); color: #fff; font-size: 1em;
+  margin-bottom: 10px; outline: none;
+}
+input:focus { background: rgba(255,255,255,.12); }
+#add-coin-name { color: #cfc5bb; margin: 6px 0 10px; }
+.empty { text-align: center; color: #a79a8e; padding: 36px 0; }
+
