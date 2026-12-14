@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crypto Portfolio</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <style>
+    body { font-family: sans-serif; padding: 16px; background: var(--tg-theme-bg-color, #fff); color: var(--tg-theme-text-color, #000); }
+    .coin { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid #ccc; }
+    #total { font-size: 1.3em; font-weight: bold; margin-top: 16px; }
+    input, button { padding: 8px; margin: 4px 0; width: 100%; box-sizing: border-box; }
+  </style>
+</head>
+<body>
+  <h3>Мой портфель</h3>
+  <input id="ticker" placeholder="ID монеты (например bitcoin)">
+  <input id="amount" type="number" step="any" placeholder="Количество">
+  <button onclick="addCoin()">Добавить</button>
+  <div id="list"></div>
+  <div id="total"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
